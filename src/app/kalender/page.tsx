@@ -18,6 +18,8 @@ interface Event {
   image?: string;
   cast?: string[];
   direction?: string;
+  subtitle?: string[]; // Zeilen direkt unter dem Titel, z. B. Autor und Übersetzung
+  rightsNote?: string; // Rechtehinweis, ganz unten im Detailfenster
   repeat?: Repeat;
 }
 
@@ -63,6 +65,9 @@ const expandEvents = (events: Event[]): Event[] =>
     return occurrences;
   });
 
+const KUNST_UNTERTITEL = ["von Yasmina Reza", "Deutsch von Eugen Helmlé"];
+const KUNST_RECHTE = "Aufführungsrechte bei Theater-Verlag Desch GmbH, Berlin | www.felix-bloch-erben.de";
+
 export default function KalenderPage() {
   // Sample upcoming events - Hier Ihre tatsächlichen Events einfügen
   const [events] = useState<Event[]>([
@@ -76,6 +81,32 @@ export default function KalenderPage() {
       description: "",
       ticketLink: "",
       price: ""
+    },
+    {
+      id: 6,
+      title: "Kunst",
+      date: new Date(2027, 0, 16, 19, 30), // 16. Januar 2027, 19:30
+      location: "Bürgerhaus Korbach, Kirchstraße 7, 34497 Korbach",
+      description: "Komödie von Yasmina Reza – Gastspiel bei der Freilichtbühne Korbach e. V. Einlass ab 18:45 Uhr. Dauer ca. 100 Minuten, ohne Pause.",
+      ticketLink: "https://www.eventim-light.com/de/a/5e39b31f30bc27000191227f/e/6b0f2ef1069cf54cbfc8bee6",
+      price: "",
+      cast: ["Kevin Nolting", "Bastian Bühler", "Luis Lessing"],
+      direction: "Sebastian Narhofer",
+      subtitle: KUNST_UNTERTITEL,
+      rightsNote: KUNST_RECHTE
+    },
+    {
+      id: 7,
+      title: "Kunst",
+      date: new Date(2027, 0, 17, 19, 30), // 17. Januar 2027, 19:30
+      location: "Bürgerhaus Korbach, Kirchstraße 7, 34497 Korbach",
+      description: "Komödie von Yasmina Reza – Gastspiel bei der Freilichtbühne Korbach e. V. Einlass ab 18:45 Uhr. Dauer ca. 100 Minuten, ohne Pause.",
+      ticketLink: "https://www.eventim-light.com/de/a/5e39b31f30bc27000191227f/e/6b0f3231069cf54cbfc8bfd8",
+      price: "",
+      cast: ["Kevin Nolting", "Bastian Bühler", "Luis Lessing"],
+      direction: "Sebastian Narhofer",
+      subtitle: KUNST_UNTERTITEL,
+      rightsNote: KUNST_RECHTE
     },
 
 //    {
@@ -343,6 +374,13 @@ export default function KalenderPage() {
               </button>
 
               <h3 className="text-2xl font-bold mb-2">{selectedEvent.title}</h3>
+              {selectedEvent.subtitle && (
+                <div className="text-slate mb-3">
+                  {selectedEvent.subtitle.map((zeile) => (
+                    <p key={zeile}>{zeile}</p>
+                  ))}
+                </div>
+              )}
               <p className="text-mist mb-4">
                 {new Date(selectedEvent.date).toLocaleDateString('de-DE', {
                   weekday: 'long',
@@ -398,6 +436,12 @@ export default function KalenderPage() {
                     Tickets reservieren
                   </a>
                 </div>
+              )}
+
+              {selectedEvent.rightsNote && (
+                <p className="mt-6 pt-4 border-t border-silver text-xs text-slate text-center">
+                  {selectedEvent.rightsNote}
+                </p>
               )}
             </div>
           </div>

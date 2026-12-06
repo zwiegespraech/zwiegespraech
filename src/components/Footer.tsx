@@ -37,7 +37,10 @@ export default function Footer() {
               <HandCoins size={20} />
               Per PayPal spenden
             </Link>
-            <Link href="/impressum" className="text-mist hover:text-light transition-colors">Impressum</Link>
+            <div className="flex justify-center md:justify-end gap-4">
+              <Link href="/impressum" className="text-mist hover:text-light transition-colors">Impressum</Link>
+              <Link href="/agb" className="text-mist hover:text-light transition-colors">AGB</Link>
+            </div>
           </div>
         </div>
 

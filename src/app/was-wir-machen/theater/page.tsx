@@ -52,6 +52,7 @@ export default function TheaterPage() {
           </a>
           <h1 className="text-4xl md:text-5xl font-display mb-6 text-center">The[ˈaː]ter</h1>
           <p className="text-2xl font-display text-center text-mist">Aktuelle Produkti[oː]n: „Kunst"</p>
+          <p className="text-lg text-center text-mist mt-3">von Yasmina Reza · Deutsch von Eugen Helmlé</p>
         </div>
       </section>
 
@@ -259,6 +260,13 @@ export default function TheaterPage() {
               </a>
             </div>
           </div>
+        </section>
+
+        {/* Rechtehinweis */}
+        <section className="py-6 bg-light border-t border-silver">
+          <p className="container mx-auto px-4 text-center text-sm text-slate">
+            Aufführungsrechte bei Theater-Verlag Desch GmbH, Berlin | www.felix-bloch-erben.de
+          </p>
         </section>
       </main>
 

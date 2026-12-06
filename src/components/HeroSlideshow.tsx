@@ -19,6 +19,13 @@ export default function HeroSlideshow() {
       alt: "Theater Logo",
       subtitle: "Alles Weitere wird Kunst"
     },
+
+        {
+      title: "Zw[i:]g[ə]spräch",
+      image: "images/usher.webp",
+      alt: "Theater Logo",
+      subtitle: "Alles Weitere wird Kunst"
+    },
   ];
 
   useEffect(() => {

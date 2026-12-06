@@ -18,7 +18,7 @@ export default function WasWirMachenPage() {
       href: "/was-wir-machen/impro",
       teaser: "Improtheater",
       description: "Ungeskriptet, spontan und im direkten Austausch: unser Improtheater.",
-      image: "/images/Kunst/IMG_8700.webp"
+      image: "/images/impro.webp"
     },
     {
       title: "H[øː]rspiel",
