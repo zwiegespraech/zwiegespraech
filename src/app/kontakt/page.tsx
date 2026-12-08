@@ -178,8 +178,8 @@ export default function KontaktPage() {
                       </li>
                       <li className="flex">
                         <span className="font-medium mr-2">YouTube:</span>
-                        <a href="https://www.youtube.com/@Zwiegespraech_theater" target="_blank" rel="noreferrer noopener" className="text-slate hover:underline">
-                          @Zwiegespraech_theater
+                        <a href="https://www.youtube.com/@Zwiegespr%C3%A4ch" target="_blank" rel="noreferrer noopener" className="text-slate hover:underline">
+                          @Zwiegespräch
                         </a>
                       </li>
                     </ul>

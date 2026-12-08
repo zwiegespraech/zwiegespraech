@@ -14,7 +14,7 @@ export default function HomePage() {
     "url": "https://zwiegespräch-theater.de",
     "sameAs": [
       "https://www.instagram.com/zwiegespraech_theater",
-      "https://www.youtube.com/@Zwiegespraech_theater"
+      "https://www.youtube.com/@Zwiegespr%C3%A4ch"
     ],
     "address": {
       "@type": "PostalAddress",

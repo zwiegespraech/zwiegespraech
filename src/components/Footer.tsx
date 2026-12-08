@@ -20,7 +20,7 @@ export default function Footer() {
               <a href="https://www.instagram.com/zwiegespraech_theater?igsh=azRjendnMjllMjlm" className="hover:text-slate transition-colors" target="_blank" rel="noopener noreferrer">
                 <Instagram size={24} />
               </a>
-              <a href="https://www.youtube.com/@Zwiegespraech_theater" className="hover:text-slate transition-colors" target="_blank" rel="noopener noreferrer">
+              <a href="https://www.youtube.com/@Zwiegespr%C3%A4ch" className="hover:text-slate transition-colors" target="_blank" rel="noopener noreferrer">
                 <Youtube size={24} />
               </a>
               <a href="mailto:info@zwiegespraech-theater.de" className="hover:text-slate transition-colors">
