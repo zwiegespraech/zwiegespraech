@@ -78,7 +78,7 @@ export default function KunstPage() {
              <div className="relative pt-[56.25%] bg-black mb-16">
   <iframe
     className="absolute top-0 left-0 w-full h-full"
-    src="https://www.youtube.com/embed/qdK0_06D7Fo" // Ersetzen Sie YOUTUBE_VIDEO_ID mit Ihrer tatsächlichen YouTube-Video-ID
+    src="https://www.youtube.com/watch?v=V5DPdeH_R1o" // Ersetzen Sie YOUTUBE_VIDEO_ID mit Ihrer tatsächlichen YouTube-Video-ID
     title="Kunst - Trailer"
     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
     allowFullScreen
