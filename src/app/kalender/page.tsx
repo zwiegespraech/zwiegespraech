@@ -114,7 +114,7 @@ export default function KalenderPage() {
       date: new Date(2027, 0, 22, 19, 0), // 22. Januar 2027, 19:00
       location: "Kulturwerkstatt (Kleiner Saal), Bahnhofstraße 64, 33102 Paderborn",
       description: "Komödie von Yasmina Reza. Einlass ab 18:15 Uhr, freie Platzwahl. Dauer ca. 100 Minuten, ohne Pause. Ermäßigt: Minderjährige, Schüler:innen und Studierende.",
-      ticketLink: "https://www.yesticket.org/e/wgegaeyJyU",
+      ticketLink: "https://www.yesticket.org/events/en/zwiegespraech-ev/?lastView=list",
       price: "18 € / ermäßigt 13 €",
       cast: ["Kevin Nolting", "Bastian Bühler", "Luis Lessing"],
       direction: "Sebastian Narhofer",

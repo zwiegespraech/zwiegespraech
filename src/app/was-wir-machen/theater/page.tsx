@@ -234,7 +234,7 @@ export default function TheaterPage() {
               einer der nächsten Produktionen mitwirken möchtest.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <a href="/kalender" className="inline-block bg-light hover:bg-ice text-dark font-semibold uppercase tracking-wider py-3 px-8 rounded-md transition-colors border border-dark">
+              <a href="https://www.yesticket.org/events/en/zwiegespraech-ev/?lastView=list" target="_blank" rel="noreferrer noopener" className="inline-block bg-light hover:bg-ice text-dark font-semibold uppercase tracking-wider py-3 px-8 rounded-md transition-colors border border-dark">
                 Termine & Tickets
               </a>
               <a href="/kontakt" className="inline-block bg-dark hover:bg-steel text-light font-semibold uppercase tracking-wider py-3 px-8 rounded-md transition-colors">
